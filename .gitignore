@@ -1,0 +1,22 @@
+.env
+*.local
+
+# Python
+backend/.env
+backend/.venv/
+backend/.uv-cache/
+backend/__pycache__/
+backend/**/*.pyc
+backend/logs/*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+frontend/*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
